@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # ~ 𝓦𝓮𝓵𝓬𝓸𝓶𝓮 𝓽𝓸 𝓶𝔂 𝓼𝓹𝓪𝓬𝓮 ~
 
@@ -39,43 +39,6 @@
   <img src="https://img.shields.io/badge/Elastic-1a1a2e?style=for-the-badge&logo=elastic&logoColor=FEC514"/>
   <br/>
   <sub><code>ffuf</code> · <code>sqlmap</code> · <code>amass</code> · <code>subfinder</code> · <code>httpx</code> · <code>zaproxy</code> · <code>mobsf</code> · <code>jadx</code> · <code>adb</code> · <code>semgrep</code> · <code>trivy</code> · <code>gitleaks</code></sub>
-</div>
-
----
-
-<h2 align="center"> ~ 𝓪𝓷𝓲𝓶𝓮 𝓬𝓸𝓻𝓷𝓮𝓻 ~ </h2>
-
-<div align="center">
-
-<img src="img/ao-buta/mai_sakurajima.png" width="150" alt="mai" />
-<img src="img/ao-buta/sakuta_azusagawa.png" width="150" alt="sakuta" />
-<img src="img/ao-buta/kaede_azusagawa.png" width="150" alt="kaede" />
-<img src="img/ao-buta/nodoka_toyohama.png" width="150" alt="nodoka" />
-<img src="img/ao-buta/rio_futaba.png" width="150" alt="rio" />
-<img src="img/ao-buta/tomoe_koga.png" width="150" alt="tomoe" />
-<img src="img/ao-buta/uzuki_hirokawa.png" width="150" alt="uzuki" />
-<img src="img/ao-buta/mai_sakurajima_1.png" width="150" alt="mai" />
-
-<br/>
-
-<img src="img/TQQ/itsukinakano.png" width="160" alt="itsuki" />
-<img src="img/TQQ/itsukigammer.png" width="160" alt="itsuki gamer" />
-<img src="img/Tokidoki-Bosotto-Russian/alisa.png" width="160" alt="alisa" />
-<img src="img/TheEmminenceInShadow/cid.png" width="160" alt="cid" />
-
-<br/>
-
-<img src="img/re-zero/10b.webp" width="160" alt="re-zero" />
-<img src="img/COE/Kiyotaka_Ayanokouenji.webp" width="160" alt="ayanokoji" />
-<img src="img/ranma/ranma1.png" width="160" alt="ranma" />
-<img src="img/ranma/ranma2.png" width="160" alt="ranma" />
-
-<br/>
-
-<img src="img/vocaloid/hatsune.png" width="160" alt="miku" />
-<img src="img/vocaloid/vocaloidchibi.png" width="160" alt="miku chibi" />
-<img src="img/vocaloid/hatsunemikudrop.gif" width="160" alt="miku gif" />
-
 </div>
 
 ---
