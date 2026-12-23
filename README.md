@@ -1,70 +1,91 @@
 <div align="center">
 
-# RATNADEEP BOSE
+# ~ 𝓦𝓮𝓵𝓬𝓸𝓶𝓮 𝓽𝓸 𝓶𝔂 𝓼𝓹𝓪𝓬𝓮 ~
 
-**SECURITY RESEARCHER · VAPT · APPSEC**
+<img src="https://media.tenor.com/rH0jFMF5z3AAAAAC/kirito-sao.gif" width="260" alt="anime" />
 
-`WEB` · `API` · `MOBILE` · `CLOUD` · `OFFENSIVE SECURITY`
-
-Kolkata, India
-
-[Portfolio](https://ratnadeep.space/) ·  [CV](https://www.ratnadeep.space/assets/docs/Ratnadeep-Bose-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/ratnadeepbose/) · [TryHackMe](https://tryhackme.com/p/RatnadeepBose) · [Credly](https://www.credly.com/users/ratnadeepbose/badges) · [Email](mailto:ratnadeepbusiness321@gmail.com)
+**security engineer** · *breaking things to make them safer* · *anime on loop*
 
 </div>
 
-## WHOAMI
+---
 
-Offensive security researcher and application security engineer. I assess web, API, mobile, and cloud systems — mapping attack surfaces, validating trust boundaries, and delivering evidence-backed, remediation-ready reports. Equal focus on client VAPT and independent research. Building depth in AWS security and detection engineering.
+<h2 align="center"> ~ 𝓪𝓫𝓸𝓾𝓽 𝓶𝓮 ~ </h2>
 
-## FOCUS
+<img align="right" src="img/TheEmminenceInShadow/cid.png" width="220" alt="cid" />
 
-- **Web** — OWASP Top 10, business logic, auth/session, access control
-- **API** — REST/GraphQL, BOLA/IDOR, authorization boundaries, schema abuse
-- **Mobile** — Android/iOS static & dynamic, APK decompilation, insecure storage
-- **Cloud** — AWS IAM misconfig, exposed services, WAF review
-- **Recon** — subdomain/asset/content discovery, historical endpoints
-- **VAPT** — black/grey-box, WSTG methodology, ASVS-mapped reporting
-- **SOC** — log analysis, alert triage, MITRE ATT&CK detection logic
-- **Automation** — Python/Bash tooling for recon, validation, reporting
+- **Name:** Ratnadeep Bose
+- **Role:** Security Engineer / AppSec
+- **What I do:** web · api · mobile · cloud — find bugs, break things, help fix them
+- **Likes:** anime, late-night hacking, learning cool stuff
+- **Wants to do:** go deeper into cloud, automation & AI security
 
-## RESEARCH
+<br clear="right"/>
 
-Independent vuln research and responsible disclosure under bug bounty scope.
+---
 
-**Recognition:** Zepto (Hall of Fame) · Paytm · Zerodha · Yatra (validated)
+<h2 align="center"> ~ 𝓵𝓸𝓪𝓭𝓸𝓾𝓽 ~ </h2>
 
-**Areas:** Auth · Access Control · BOLA/IDOR · Business Logic · API Security · Injection · Misconfiguration · Data Exposure · Attack Surface Discovery
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=linux,bash,python,aws,docker,git,github,kali&theme=dark&perline=8" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Burp_Suite-1a1a2e?style=for-the-badge&logo=burpsuite&logoColor=FF6633"/>
+  <img src="https://img.shields.io/badge/Nmap-1a1a2e?style=for-the-badge&logoColor=4F8CC9"/>
+  <img src="https://img.shields.io/badge/Nuclei-1a1a2e?style=for-the-badge&logoColor=A78BFA"/>
+  <img src="https://img.shields.io/badge/Wireshark-1a1a2e?style=for-the-badge&logo=wireshark&logoColor=1679A7"/>
+  <img src="https://img.shields.io/badge/Metasploit-1a1a2e?style=for-the-badge&logo=metasploit&logoColor=2596CD"/>
+  <img src="https://img.shields.io/badge/Frida-1a1a2e?style=for-the-badge&logoColor=E8613A"/>
+  <img src="https://img.shields.io/badge/Splunk-1a1a2e?style=for-the-badge&logo=splunk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Elastic-1a1a2e?style=for-the-badge&logo=elastic&logoColor=FEC514"/>
+  <br/>
+  <sub><code>ffuf</code> · <code>sqlmap</code> · <code>amass</code> · <code>subfinder</code> · <code>httpx</code> · <code>zaproxy</code> · <code>mobsf</code> · <code>jadx</code> · <code>adb</code> · <code>semgrep</code> · <code>trivy</code> · <code>gitleaks</code></sub>
+</div>
 
-Recent mobile research: APK decompilation, traffic interception, manifest analysis for realistic in-scope attack paths.
+---
 
-## EXPERIENCE
+<h2 align="center"> ~ 𝓪𝓷𝓲𝓶𝓮 𝓬𝓸𝓻𝓷𝓮𝓻 ~ </h2>
 
-**Information Security Intern** — Digi Samurai LLP · Kolkata · 2026
-Web/API VAPT · mobile assessments (static/dynamic) · recon & attack-surface mapping · reproducible PoC validation · WSTG/ASVS-mapped client reports · risk analysis & remediation guidance · security-ops support
+<div align="center">
 
-**Independent Security Research**
-Ongoing bug bounty (web & mobile) · methodology development via WebGoat
+<img src="img/ao-buta/mai_sakurajima.png" width="150" alt="mai" />
+<img src="img/ao-buta/sakuta_azusagawa.png" width="150" alt="sakuta" />
+<img src="img/ao-buta/kaede_azusagawa.png" width="150" alt="kaede" />
+<img src="img/ao-buta/nodoka_toyohama.png" width="150" alt="nodoka" />
+<img src="img/ao-buta/rio_futaba.png" width="150" alt="rio" />
+<img src="img/ao-buta/tomoe_koga.png" width="150" alt="tomoe" />
+<img src="img/ao-buta/uzuki_hirokawa.png" width="150" alt="uzuki" />
+<img src="img/ao-buta/mai_sakurajima_1.png" width="150" alt="mai" />
 
-## TOOLKIT
+<br/>
 
-`Burp` `ZAP` `Nmap` `Nuclei` `ffuf` `Gobuster` `SQLmap` `Metasploit` `Nikto` `WPScan` `Subfinder` `Amass` `httpx` `Katana` `gau` `Arjun` `MobSF` `Frida` `Objection` `JADX` `Apktool` `ADB` `Python` `Bash` `Linux` `AWS` `Splunk` `Elastic` `MITRE ATT&CK`
+<img src="img/TQQ/itsukinakano.png" width="160" alt="itsuki" />
+<img src="img/TQQ/itsukigammer.png" width="160" alt="itsuki gamer" />
+<img src="img/Tokidoki-Bosotto-Russian/alisa.png" width="160" alt="alisa" />
+<img src="img/TheEmminenceInShadow/cid.png" width="160" alt="cid" />
 
-## CERTIFICATIONS
+<br/>
 
-SOC L1 · SOC L2 · Security Engineer · Jr Penetration Tester · Web Fundamentals · DevSecOps · AWS Cloud Security · CRTOM · CLLMSE · Python Essentials 1 & 2
+<img src="img/re-zero/10b.webp" width="160" alt="re-zero" />
+<img src="img/COE/Kiyotaka_Ayanokouenji.webp" width="160" alt="ayanokoji" />
+<img src="img/ranma/ranma1.png" width="160" alt="ranma" />
+<img src="img/ranma/ranma2.png" width="160" alt="ranma" />
 
-## TRAJECTORY
+<br/>
 
-AppSec → Web/API/Mobile → Security Engineering → AWS Security → Automation/Detection → AI Security
+<img src="img/vocaloid/hatsune.png" width="160" alt="miku" />
+<img src="img/vocaloid/vocaloidchibi.png" width="160" alt="miku chibi" />
+<img src="img/vocaloid/hatsunemikudrop.gif" width="160" alt="miku gif" />
 
-## PRINCIPLES
-
-Understand before testing · prove with reproducible evidence · measure impact not assumptions · explain risk actionably · respect authorization & responsible disclosure
+</div>
 
 ---
 
 <div align="center">
 
-**FIND. VALIDATE. REMEDIATE.**
+<h2>~ 𝓽𝓱𝓪𝓷𝓴𝓼 𝓯𝓸𝓻 𝓿𝓲𝓼𝓲𝓽𝓲𝓷𝓰 ~</h2>
+
+<img src="https://i.pinimg.com/originals/8d/4b/77/8d4b77c44b7a68c0fd609411e2c0ec3c.gif" width="260" alt="anime" />
+
+*find · break · secure · repeat*
 
 </div>
