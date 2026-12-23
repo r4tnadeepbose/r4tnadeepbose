@@ -47,7 +47,7 @@
 
 ### thanks for visiting
 
-<img src="https://media1.tenor.com/m/ihnY_9arsNIAAAAC/solo-leveling-season-2-jin-woo-shadows.gif" width="350" alt="solo leveling" />
+<img src="tenor.gif" width="350" alt="solo leveling" />
 
 *find · break · secure · repeat*
 
