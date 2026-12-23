@@ -1,6 +1,6 @@
 ﻿<div align="center">
 
-# ~ 𝓦𝓮𝓵𝓬𝓸𝓶𝓮 𝓽𝓸 𝓶𝔂 𝓼𝓹𝓪𝓬𝓮 ~
+# welcome to my space
 
 <img src="https://media.tenor.com/rH0jFMF5z3AAAAAC/kirito-sao.gif" width="260" alt="anime" />
 
@@ -10,7 +10,7 @@
 
 ---
 
-<h2 align="center"> ~ 𝓪𝓫𝓸𝓾𝓽 𝓶𝓮 ~ </h2>
+<h2 align="center"> ~ about me ~ </h2>
 
 <img align="right" src="img/TheEmminenceInShadow/cid.png" width="220" alt="cid" />
 
@@ -24,7 +24,7 @@
 
 ---
 
-<h2 align="center"> ~ 𝓵𝓸𝓪𝓭𝓸𝓾𝓽 ~ </h2>
+<h2 align="center"> ~ loadout ~ </h2>
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=linux,bash,python,aws,docker,git,github,kali&theme=dark&perline=8" />
