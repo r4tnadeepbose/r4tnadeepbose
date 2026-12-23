@@ -2,7 +2,7 @@
 
 # welcome to my space
 
-<img src="https://media.tenor.com/rH0jFMF5z3AAAAAC/kirito-sao.gif" width="260" alt="anime" />
+<img src="https://media1.tenor.com/m/1fM4O_Ow6XYAAAAC/solo-leveling-sung-jin-woo.gif" width="350" alt="solo leveling" />
 
 **security engineer** · *breaking things to make them safer* · *anime on loop*
 
@@ -12,7 +12,7 @@
 
 <h2 align="center"> ~ about me ~ </h2>
 
-<img align="right" src="img/TheEmminenceInShadow/cid.png" width="220" alt="cid" />
+<img align="right" src="https://media1.tenor.com/m/Gsr98ucaEbMAAAAC/sung-jin-woo-summon.gif" width="260" alt="solo leveling" />
 
 - **Name:** Ratnadeep Bose
 - **Role:** Security Engineer / AppSec
@@ -47,7 +47,7 @@
 
 ### thanks for visiting
 
-<img src="https://i.pinimg.com/originals/8d/4b/77/8d4b77c44b7a68c0fd609411e2c0ec3c.gif" width="260" alt="anime" />
+<img src="https://media1.tenor.com/m/ihnY_9arsNIAAAAC/solo-leveling-season-2-jin-woo-shadows.gif" width="350" alt="solo leveling" />
 
 *find · break · secure · repeat*
 
