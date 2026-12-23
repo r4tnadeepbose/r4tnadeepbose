@@ -2,7 +2,7 @@
 
 # welcome to my space
 
-<img src="https://media1.tenor.com/m/1fM4O_Ow6XYAAAAC/solo-leveling-sung-jin-woo.gif" width="350" alt="solo leveling" />
+<img src="assets/solo-leveling-sung-jin-woo.gif" width="350" alt="solo leveling" />
 
 **security engineer** · *breaking things to make them safer* · *anime on loop*
 
@@ -12,7 +12,7 @@
 
 <h2 align="center"> ~ about me ~ </h2>
 
-<img align="right" src="https://media1.tenor.com/m/Gsr98ucaEbMAAAAC/sung-jin-woo-summon.gif" width="260" alt="solo leveling" />
+<img align="right" src="assets/sung-jin-woo-summon.gif" width="260" alt="solo leveling" />
 
 - **Name:** Ratnadeep Bose
 - **Role:** Security Engineer / AppSec
@@ -27,16 +27,16 @@
 <h2 align="center"> ~ loadout ~ </h2>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=linux,bash,python,aws,docker,git,github,kali&theme=dark&perline=8" />
+  <img src="assets/skillicons.svg" alt="skills" />
   <br/><br/>
-  <img src="https://img.shields.io/badge/Burp_Suite-1a1a2e?style=for-the-badge&logo=burpsuite&logoColor=FF6633"/>
-  <img src="https://img.shields.io/badge/Nmap-1a1a2e?style=for-the-badge&logoColor=4F8CC9"/>
-  <img src="https://img.shields.io/badge/Nuclei-1a1a2e?style=for-the-badge&logoColor=A78BFA"/>
-  <img src="https://img.shields.io/badge/Wireshark-1a1a2e?style=for-the-badge&logo=wireshark&logoColor=1679A7"/>
-  <img src="https://img.shields.io/badge/Metasploit-1a1a2e?style=for-the-badge&logo=metasploit&logoColor=2596CD"/>
-  <img src="https://img.shields.io/badge/Frida-1a1a2e?style=for-the-badge&logoColor=E8613A"/>
-  <img src="https://img.shields.io/badge/Splunk-1a1a2e?style=for-the-badge&logo=splunk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Elastic-1a1a2e?style=for-the-badge&logo=elastic&logoColor=FEC514"/>
+  <img src="assets/badge-burpsuite.svg" alt="Burp Suite"/>
+  <img src="assets/badge-nmap.svg" alt="Nmap"/>
+  <img src="assets/badge-nuclei.svg" alt="Nuclei"/>
+  <img src="assets/badge-wireshark.svg" alt="Wireshark"/>
+  <img src="assets/badge-metasploit.svg" alt="Metasploit"/>
+  <img src="assets/badge-frida.svg" alt="Frida"/>
+  <img src="assets/badge-splunk.svg" alt="Splunk"/>
+  <img src="assets/badge-elastic.svg" alt="Elastic"/>
   <br/>
   <sub><code>ffuf</code> · <code>sqlmap</code> · <code>amass</code> · <code>subfinder</code> · <code>httpx</code> · <code>zaproxy</code> · <code>mobsf</code> · <code>jadx</code> · <code>adb</code> · <code>semgrep</code> · <code>trivy</code> · <code>gitleaks</code></sub>
 </div>
