@@ -42,9 +42,12 @@
 
 <div align="center">
 
-<img src="assets/tenor.gif" width="420" alt="Solo Leveling" />
+### thanks for visiting
 
-*find - break - secure - repeat*
+<a href="https://itunes.apple.com/app/apple-store/id917932200?pt=39040802&ct=Media1GIFV2&mt=8"><img src="assets/tenor.gif" width="350" alt="solo leveling" /></a>
+
+*find · break · secure · repeat*
 
 </div>
+
 
