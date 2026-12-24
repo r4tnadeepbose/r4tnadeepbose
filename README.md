@@ -26,18 +26,6 @@
 
 ## Loadout
 
-<div align="center">
-  <img src="assets/badge-burpsuite.svg" alt="Burp Suite"/>
-  <img src="assets/badge-nmap.svg" alt="Nmap"/>
-  <img src="assets/badge-nuclei.svg" alt="Nuclei"/>
-  <img src="assets/badge-wireshark.svg" alt="Wireshark"/>
-  <img src="assets/badge-metasploit.svg" alt="Metasploit"/>
-  <img src="assets/badge-frida.svg" alt="Frida"/>
-  <img src="assets/badge-splunk.svg" alt="Splunk"/>
-  <img src="assets/badge-elastic.svg" alt="Elastic"/>
-</div>
-
-<br/>
 
 | Category | Loadout |
 |---|---|
@@ -59,3 +47,4 @@
 *find - break - secure - repeat*
 
 </div>
+
