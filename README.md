@@ -44,18 +44,18 @@
   <img src="assets/skill-icons/bash.svg" width="48" height="48" alt="bash" title="bash" />
   <img src="assets/skill-icons/circleci.svg" width="48" height="48" alt="circleci" title="circleci" />
   <img src="assets/skill-icons/docker.svg" width="48" height="48" alt="docker" title="docker" />
+  <img src="assets/skill-icons/elasticsearch.svg" width="48" height="48" alt="elasticsearch" title="elasticsearch" />
   <img src="assets/skill-icons/gcp.svg" width="48" height="48" alt="gcp" title="gcp" />
   <img src="assets/skill-icons/git.svg" width="48" height="48" alt="git" title="git" />
   <img src="assets/skill-icons/github-actions.svg" width="48" height="48" alt="github-actions" title="github-actions" />
   <img src="assets/skill-icons/gitlab-ci.svg" width="48" height="48" alt="gitlab-ci" title="gitlab-ci" />
-  <img src="assets/skill-icons/helm.svg" width="48" height="48" alt="helm" title="helm" />
+  <img src="assets/skill-icons/go.svg" width="48" height="48" alt="go" title="go" />
   <img src="assets/skill-icons/jenkins.svg" width="48" height="48" alt="jenkins" title="jenkins" />
   <img src="assets/skill-icons/kali.svg" width="48" height="48" alt="kali" title="kali" />
   <img src="assets/skill-icons/kubernetes.svg" width="48" height="48" alt="kubernetes" title="kubernetes" />
   <img src="assets/skill-icons/langchain.svg" width="48" height="48" alt="langchain" title="langchain" />
   <img src="assets/skill-icons/linux.svg" width="48" height="48" alt="linux" title="linux" />
   <img src="assets/skill-icons/mysql.svg" width="48" height="48" alt="mysql" title="mysql" />
-  <img src="assets/skill-icons/podman.svg" width="48" height="48" alt="podman" title="podman" />
   <img src="assets/skill-icons/postgresql.svg" width="48" height="48" alt="postgresql" title="postgresql" />
   <img src="assets/skill-icons/postman.svg" width="48" height="48" alt="postman" title="postman" />
   <img src="assets/skill-icons/python.svg" width="48" height="48" alt="python" title="python" />
